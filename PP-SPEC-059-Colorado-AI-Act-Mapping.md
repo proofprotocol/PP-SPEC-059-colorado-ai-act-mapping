@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
 | Date | October 8, 2026 |
-| License | CC BY 4.0 |
+| License | Apache License 2.0 |
 | Maps to | Colorado Artificial Intelligence Act (SB 24-205), as amended and as repealed and reenacted by SB 26-189 (Automated Decision-Making Technology) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -126,7 +126,7 @@ SB 24-205 and SB 26-189 are public law of the State of Colorado, enacted by the 
 
 Implementation status is stated in section 1, including the items that could not be confirmed from official sources. The official publication terms for the Colorado Revised Statutes SHOULD be checked at the authoritative source before reproducing statutory text.
 
-This Proof Protocol mapping is independently authored and Licensed under the Greater Good Commercial License 1.0 (see LICENSE.md); text CC BY 4.0 under its Part S. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted or access-controlled, contributors MUST NOT copy protected normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used where legally appropriate.
 
@@ -144,4 +144,4 @@ This mapping is versioned independently of the Colorado Artificial Intelligence 
 
 ---
 
-*Proof Protocol · proofprotocol.io · CC BY 4.0*
+*Proof Protocol · proofprotocol.io · Apache License 2.0*
