@@ -1,7 +1,7 @@
 # PP-SPEC-059: Proof of Efficacy Mapping to the Colorado Artificial Intelligence Act
 
 **Status:** DRAFT v0.1  
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®  
+**Author:** Craig Thomas Ellrod  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-059-Colorado-AI-Act-Mapping.md`](./PP-SPEC-059-Colorado-AI-Act-Mapping.md)

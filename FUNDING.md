@@ -1,7 +1,7 @@
 # Funding Disclosure
 
 Work: PP-SPEC-059: Proof of Efficacy Mapping to the Colorado Artificial Intelligence Act
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
